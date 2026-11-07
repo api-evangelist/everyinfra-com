@@ -1,4 +1,4 @@
-# everyinfra-com
+# EveryInfra
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-everyinfra-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://everyinfra.com/
+AI 时代的基础设施平台:106 个平台、573 项数据能力，以及全网搜索、验证码识别和充值用户免费的 AI 接口。一把 API Key、一个钱包通吃 106 个平台、573 项能力；API、MCP、SDK 三种接入。提供统一的 API 接口，支持 REST 与 MCP，帮助开发者快速集成多平台数据。
+
+**Areas:** AI · Infrastructure · Data · Platform · API
+
+## EveryInfra on APIs.io
+
+Everything profiled for EveryInfra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/everyinfra-com/](https://apis.io/providers/everyinfra-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [EveryInfra Account API](https://apis.io/apis/everyinfra-com/everyinfra-com-account-api/) — Your own account with an API key: balance, discount tier, rate limit, usage, calls, billing, and with write scopes keys, settings and webhooks
+- [EveryInfra AI API](https://apis.io/apis/everyinfra-com/everyinfra-com-ai-api/) — OpenAI-compatible AI API, free for accounts that have topped up
+- [EveryInfra Availability API](https://apis.io/apis/everyinfra-com/everyinfra-com-availability-api/) — Health of every product; no API key needed
+- [EveryInfra Captcha API](https://apis.io/apis/everyinfra-com/everyinfra-com-captcha-api/) — EverySolve — captcha solving, charged per successful solve
+- [EveryInfra Discovery API](https://apis.io/apis/everyinfra-com/everyinfra-com-discovery-api/) — The Discovery API from EveryInfra — 1 operation(s) for discovery.
+- [EveryInfra Email API](https://apis.io/apis/everyinfra-com/everyinfra-com-email-api/) — The Email API from EveryInfra — 9 operation(s) for email.
+- [EveryInfra Marketplace API](https://apis.io/apis/everyinfra-com/everyinfra-com-marketplace-api/) — The Marketplace API from EveryInfra — 5 operation(s) for marketplace.
+- [EveryInfra Proxy API](https://apis.io/apis/everyinfra-com/everyinfra-com-proxy-api/) — The Proxy API from EveryInfra — 3 operation(s) for proxy.
+- [EveryInfra Search API](https://apis.io/apis/everyinfra-com/everyinfra-com-search-api/) — EverySearch — web retrieval across mechanism-distinct chains
+- [EveryInfra SMS API](https://apis.io/apis/everyinfra-com/everyinfra-com-sms-api/) — The SMS API from EveryInfra — 8 operation(s) for sms.
+- [EveryInfra Social API](https://apis.io/apis/everyinfra-com/everyinfra-com-social-api/) — Universal social & search endpoint
+- [EveryInfra Support API](https://apis.io/apis/everyinfra-com/everyinfra-com-support-api/) — Human support tickets opened with any API key; free
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Everyinfra Com Agentic Access](https://apis.io/agentic-access/everyinfra-com/everyinfra-com-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Everyinfra Com Openapi Overlay](https://apis.io/overlays/everyinfra-com/everyinfra-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [EveryInfra API Rules](https://apis.io/rules/everyinfra-com/everyinfra-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Everyinfra Com Authentication](https://apis.io/security/everyinfra-com/everyinfra-com-authentication/)
+- [Everyinfra Com Domain Security](https://apis.io/security/everyinfra-com/everyinfra-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Everyinfra Com Scopes](https://apis.io/scopes/everyinfra-com/everyinfra-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Everyinfra Com Plans Pricing](https://apis.io/plans/everyinfra-com/everyinfra-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Everyinfra Com Rate Limits](https://apis.io/rate-limits/everyinfra-com/everyinfra-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://everyinfra.com/)
+- [Documentation](https://everyinfra.com/docs)
+- [API reference](https://everyinfra.com/docs)
+- [Pricing](https://everyinfra.com/pricing)
+- [Changelog](https://github.com/everyinfra/analysis-skills/releases/download/v0.4.1/everyinfra-analysis-skills-v0.4.1.zip)
+- [Blog](https://everyinfra.com/blog)
+- [Terms of service](https://everyinfra.com/terms)
+- [Privacy policy](https://everyinfra.com/privacy)
+- [GitHub](https://github.com/everyinfra)
+- [Status](https://everyinfra.com/status)
+
+## API Evangelist rating
+
+**Kin Score 54.9** — strong · rubric 0.26.0 · scored 2026-11-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 58.3 |
+| Contract quality | 45.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 36.8 |
+| Developer ergonomics | 44.5 |
+| Access clarity | 60.0 |
+
+**Agent readiness 42.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/everyinfra-com/](https://apis.io/providers/everyinfra-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for EveryInfra: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/everyinfra-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
