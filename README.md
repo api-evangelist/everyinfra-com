@@ -64,15 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AI 时代的基础设施平台:106 个平台、573 项数据能力，以及全网搜索、验证码识别和充值用户免费的 AI 接口。一把 API Key、一个钱包通吃 106 个平台、573 项能力；API、MCP、SDK 三种接入。提供统一的 API 接口，支持 REST 与 MCP，帮助开发者快速集成多平台数据。
+EveryInfra provides an AI infrastructure platform offering unified API access to over 100 data sources and AI capabilities. Developers can use a single API key and wallet to integrate services such as web search, captcha solving, email sending, and various e‑commerce and social media data APIs. The platform supports REST and MCP interfaces, enabling rapid integration across a wide range of tools and datasets.
 
-**Areas:** AI · Infrastructure · Data · Platform · API
+**Areas:** Artificial Intelligence · Infrastructure · Data · Platform · Data APIs · AI Search · E‑commerce Data · Social Media Data · Search Infrastructure · Developers · Marketplace
 
 ## EveryInfra on APIs.io
 
 Everything profiled for EveryInfra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/everyinfra-com/](https://apis.io/providers/everyinfra-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (138)
 
 - [EveryInfra Account API](https://apis.io/apis/everyinfra-com/everyinfra-com-account-api/) — Your own account with an API key: balance, discount tier, rate limit, usage, calls, billing, and with write scopes keys, settings and webhooks
 - [EveryInfra AI API](https://apis.io/apis/everyinfra-com/everyinfra-com-ai-api/) — OpenAI-compatible AI API, free for accounts that have topped up
@@ -86,6 +86,132 @@ Everything profiled for EveryInfra is published on APIs.io rather than in this r
 - [EveryInfra SMS API](https://apis.io/apis/everyinfra-com/everyinfra-com-sms-api/) — The SMS API from EveryInfra — 8 operation(s) for sms.
 - [EveryInfra Social API](https://apis.io/apis/everyinfra-com/everyinfra-com-social-api/) — Universal social & search endpoint
 - [EveryInfra Support API](https://apis.io/apis/everyinfra-com/everyinfra-com-support-api/) — Human support tickets opened with any API key; free
+- [EveryInfra AI Answers: Multi-Engine API](https://apis.io/apis/everyinfra-com/everyinfra-com-ai-answers-multi-engine-api/) — AI Answers: Multi-Engine data
+- [EveryInfra Airbnb API](https://apis.io/apis/everyinfra-com/everyinfra-com-airbnb-api/) — Airbnb data
+- [EveryInfra Alibaba.com API](https://apis.io/apis/everyinfra-com/everyinfra-com-alibaba-com-api/) — Alibaba.com data
+- [EveryInfra Ali Express API](https://apis.io/apis/everyinfra-com/everyinfra-com-aliexpress-api/) — AliExpress data
+- [EveryInfra Amazon API](https://apis.io/apis/everyinfra-com/everyinfra-com-amazon-api/) — Amazon data
+- [EveryInfra App Store API](https://apis.io/apis/everyinfra-com/everyinfra-com-app-store-api/) — App Store data
+- [EveryInfra Apple Maps API](https://apis.io/apis/everyinfra-com/everyinfra-com-apple-maps-api/) — Apple Maps data
+- [EveryInfra Behance API](https://apis.io/apis/everyinfra-com/everyinfra-com-behance-api/) — Behance data
+- [EveryInfra Bilibili API](https://apis.io/apis/everyinfra-com/everyinfra-com-bilibili-api/) — Bilibili data
+- [EveryInfra Bing API](https://apis.io/apis/everyinfra-com/everyinfra-com-bing-api/) — Bing data
+- [EveryInfra Bing Maps API](https://apis.io/apis/everyinfra-com/everyinfra-com-bing-maps-api/) — Bing Maps data
+- [EveryInfra Bluesky API](https://apis.io/apis/everyinfra-com/everyinfra-com-bluesky-api/) — Bluesky data
+- [EveryInfra Booking API](https://apis.io/apis/everyinfra-com/everyinfra-com-booking-api/) — Booking data
+- [EveryInfra Capterra API](https://apis.io/apis/everyinfra-com/everyinfra-com-capterra-api/) — Capterra data
+- [EveryInfra ChatGPT Answers API](https://apis.io/apis/everyinfra-com/everyinfra-com-chatgpt-answers-api/) — ChatGPT Answers data
+- [EveryInfra Clutch API](https://apis.io/apis/everyinfra-com/everyinfra-com-clutch-api/) — Clutch data
+- [EveryInfra Company Data API](https://apis.io/apis/everyinfra-com/everyinfra-com-company-data-api/) — Company Data data
+- [EveryInfra Copilot Answers API](https://apis.io/apis/everyinfra-com/everyinfra-com-copilot-answers-api/) — Copilot Answers data
+- [EveryInfra Craigslist API](https://apis.io/apis/everyinfra-com/everyinfra-com-craigslist-api/) — Craigslist data
+- [EveryInfra Crexi API](https://apis.io/apis/everyinfra-com/everyinfra-com-crexi-api/) — Crexi data
+- [EveryInfra Crypto Market Data API](https://apis.io/apis/everyinfra-com/everyinfra-com-crypto-market-data-api/) — Crypto Market Data data
+- [EveryInfra Crypto News API](https://apis.io/apis/everyinfra-com/everyinfra-com-crypto-news-api/) — Crypto News data
+- [EveryInfra Dailymotion API](https://apis.io/apis/everyinfra-com/everyinfra-com-dailymotion-api/) — Dailymotion data
+- [EveryInfra Deviant Art API](https://apis.io/apis/everyinfra-com/everyinfra-com-deviantart-api/) — DeviantArt data
+- [EveryInfra Dewu API](https://apis.io/apis/everyinfra-com/everyinfra-com-dewu-api/) — Dewu data
+- [EveryInfra Dianping API](https://apis.io/apis/everyinfra-com/everyinfra-com-dianping-api/) — Dianping data
+- [EveryInfra Dice API](https://apis.io/apis/everyinfra-com/everyinfra-com-dice-api/) — Dice data
+- [EveryInfra Discord API](https://apis.io/apis/everyinfra-com/everyinfra-com-discord-api/) — Discord data
+- [EveryInfra Douban API](https://apis.io/apis/everyinfra-com/everyinfra-com-douban-api/) — Douban data
+- [EveryInfra Douyin API](https://apis.io/apis/everyinfra-com/everyinfra-com-douyin-api/) — Douyin data
+- [EveryInfra Dribbble API](https://apis.io/apis/everyinfra-com/everyinfra-com-dribbble-api/) — Dribbble data
+- [EveryInfra Duck Duck Go API](https://apis.io/apis/everyinfra-com/everyinfra-com-duckduckgo-api/) — DuckDuckGo data
+- [EveryInfra DuckDuckGo Maps API](https://apis.io/apis/everyinfra-com/everyinfra-com-duckduckgo-maps-api/) — DuckDuckGo Maps data
+- [EveryInfra eBay API](https://apis.io/apis/everyinfra-com/everyinfra-com-ebay-api/) — eBay data
+- [EveryInfra Etsy API](https://apis.io/apis/everyinfra-com/everyinfra-com-etsy-api/) — Etsy data
+- [EveryInfra Eventbrite API](https://apis.io/apis/everyinfra-com/everyinfra-com-eventbrite-api/) — Eventbrite data
+- [EveryInfra Expedia API](https://apis.io/apis/everyinfra-com/everyinfra-com-expedia-api/) — Expedia data
+- [EveryInfra Facebook API](https://apis.io/apis/everyinfra-com/everyinfra-com-facebook-api/) — Facebook data
+- [EveryInfra Flickr API](https://apis.io/apis/everyinfra-com/everyinfra-com-flickr-api/) — Flickr data
+- [EveryInfra G2 API](https://apis.io/apis/everyinfra-com/everyinfra-com-g2-api/) — G2 data
+- [EveryInfra Gab API](https://apis.io/apis/everyinfra-com/everyinfra-com-gab-api/) — Gab data
+- [EveryInfra Gemini Answers API](https://apis.io/apis/everyinfra-com/everyinfra-com-gemini-answers-api/) — Gemini Answers data
+- [EveryInfra GitHub API](https://apis.io/apis/everyinfra-com/everyinfra-com-github-api/) — GitHub data
+- [EveryInfra Glassdoor API](https://apis.io/apis/everyinfra-com/everyinfra-com-glassdoor-api/) — Glassdoor data
+- [EveryInfra Google Ads Transparency Center API](https://apis.io/apis/everyinfra-com/everyinfra-com-google-ads-transparency-center-api/) — Google Ads Transparency Center data
+- [EveryInfra Google AI Mode Answers API](https://apis.io/apis/everyinfra-com/everyinfra-com-google-ai-mode-answers-api/) — Google AI Mode Answers data
+- [EveryInfra Google AI Overview Answers API](https://apis.io/apis/everyinfra-com/everyinfra-com-google-ai-overview-answers-api/) — Google AI Overview Answers data
+- [EveryInfra Google Maps Reviews API](https://apis.io/apis/everyinfra-com/everyinfra-com-google-maps-reviews-api/) — Google Maps Reviews data
+- [EveryInfra Google News API](https://apis.io/apis/everyinfra-com/everyinfra-com-google-news-api/) — Google News data
+- [EveryInfra Google Play API](https://apis.io/apis/everyinfra-com/everyinfra-com-google-play-api/) — Google Play data
+- [EveryInfra Google Search Results API](https://apis.io/apis/everyinfra-com/everyinfra-com-google-search-results-api/) — Google Search Results data
+- [EveryInfra Google Shopping API](https://apis.io/apis/everyinfra-com/everyinfra-com-google-shopping-api/) — Google Shopping data
+- [EveryInfra Google Trends API](https://apis.io/apis/everyinfra-com/everyinfra-com-google-trends-api/) — Google Trends data
+- [EveryInfra Grokipedia API](https://apis.io/apis/everyinfra-com/everyinfra-com-grokipedia-api/) — Grokipedia data
+- [EveryInfra Hongguo Short Drama API](https://apis.io/apis/everyinfra-com/everyinfra-com-hongguo-short-drama-api/) — Hongguo Short Drama data
+- [EveryInfra Indeed API](https://apis.io/apis/everyinfra-com/everyinfra-com-indeed-api/) — Indeed data
+- [EveryInfra Instagram API](https://apis.io/apis/everyinfra-com/everyinfra-com-instagram-api/) — Instagram data
+- [EveryInfra I QIYI API](https://apis.io/apis/everyinfra-com/everyinfra-com-iqiyi-api/) — iQIYI data
+- [EveryInfra JD.com API](https://apis.io/apis/everyinfra-com/everyinfra-com-jd-com-api/) — JD.com data
+- [EveryInfra Juejin API](https://apis.io/apis/everyinfra-com/everyinfra-com-juejin-api/) — Juejin data
+- [EveryInfra Kalshi API](https://apis.io/apis/everyinfra-com/everyinfra-com-kalshi-api/) — Kalshi data
+- [EveryInfra Kuaishou API](https://apis.io/apis/everyinfra-com/everyinfra-com-kuaishou-api/) — Kuaishou data
+- [EveryInfra Lemmy API](https://apis.io/apis/everyinfra-com/everyinfra-com-lemmy-api/) — Lemmy data
+- [EveryInfra Lobsters API](https://apis.io/apis/everyinfra-com/everyinfra-com-lobsters-api/) — Lobsters data
+- [EveryInfra Low End Talk API](https://apis.io/apis/everyinfra-com/everyinfra-com-lowendtalk-api/) — LowEndTalk data
+- [EveryInfra Maoyan API](https://apis.io/apis/everyinfra-com/everyinfra-com-maoyan-api/) — Maoyan data
+- [EveryInfra Mastodon API](https://apis.io/apis/everyinfra-com/everyinfra-com-mastodon-api/) — Mastodon data
+- [EveryInfra Medium API](https://apis.io/apis/everyinfra-com/everyinfra-com-medium-api/) — Medium data
+- [EveryInfra Meituan API](https://apis.io/apis/everyinfra-com/everyinfra-com-meituan-api/) — Meituan data
+- [EveryInfra Naukri API](https://apis.io/apis/everyinfra-com/everyinfra-com-naukri-api/) — Naukri data
+- [EveryInfra Naver API](https://apis.io/apis/everyinfra-com/everyinfra-com-naver-api/) — Naver data
+- [EveryInfra NetEase Cloud Music API](https://apis.io/apis/everyinfra-com/everyinfra-com-netease-cloud-music-api/) — NetEase Cloud Music data
+- [EveryInfra Nextdoor API](https://apis.io/apis/everyinfra-com/everyinfra-com-nextdoor-api/) — Nextdoor data
+- [EveryInfra Node Seek API](https://apis.io/apis/everyinfra-com/everyinfra-com-nodeseek-api/) — NodeSeek data
+- [EveryInfra Odysee API](https://apis.io/apis/everyinfra-com/everyinfra-com-odysee-api/) — Odysee data
+- [EveryInfra OLX Brazil API](https://apis.io/apis/everyinfra-com/everyinfra-com-olx-brazil-api/) — OLX Brazil data
+- [EveryInfra Owler API](https://apis.io/apis/everyinfra-com/everyinfra-com-owler-api/) — Owler data
+- [EveryInfra Patreon API](https://apis.io/apis/everyinfra-com/everyinfra-com-patreon-api/) — Patreon data
+- [EveryInfra Perplexity Answers API](https://apis.io/apis/everyinfra-com/everyinfra-com-perplexity-answers-api/) — Perplexity Answers data
+- [EveryInfra Pinduoduo API](https://apis.io/apis/everyinfra-com/everyinfra-com-pinduoduo-api/) — Pinduoduo data
+- [EveryInfra Pinterest API](https://apis.io/apis/everyinfra-com/everyinfra-com-pinterest-api/) — Pinterest data
+- [EveryInfra Polymarket API](https://apis.io/apis/everyinfra-com/everyinfra-com-polymarket-api/) — Polymarket data
+- [EveryInfra Product Hunt API](https://apis.io/apis/everyinfra-com/everyinfra-com-product-hunt-api/) — Product Hunt data
+- [EveryInfra Quora API](https://apis.io/apis/everyinfra-com/everyinfra-com-quora-api/) — Quora data
+- [EveryInfra Realtor API](https://apis.io/apis/everyinfra-com/everyinfra-com-realtor-api/) — Realtor data
+- [EveryInfra Reddit API](https://apis.io/apis/everyinfra-com/everyinfra-com-reddit-api/) — Reddit data
+- [EveryInfra Rumble API](https://apis.io/apis/everyinfra-com/everyinfra-com-rumble-api/) — Rumble data
+- [EveryInfra SEEK API](https://apis.io/apis/everyinfra-com/everyinfra-com-seek-api/) — SEEK data
+- [EveryInfra Shopee API](https://apis.io/apis/everyinfra-com/everyinfra-com-shopee-api/) — Shopee data
+- [EveryInfra Similarweb API](https://apis.io/apis/everyinfra-com/everyinfra-com-similarweb-api/) — Similarweb data
+- [EveryInfra Snapchat API](https://apis.io/apis/everyinfra-com/everyinfra-com-snapchat-api/) — Snapchat data
+- [EveryInfra Sound Cloud API](https://apis.io/apis/everyinfra-com/everyinfra-com-soundcloud-api/) — SoundCloud data
+- [EveryInfra Spotify API](https://apis.io/apis/everyinfra-com/everyinfra-com-spotify-api/) — Spotify data
+- [EveryInfra Step Stone API](https://apis.io/apis/everyinfra-com/everyinfra-com-stepstone-api/) — StepStone data
+- [EveryInfra Substack API](https://apis.io/apis/everyinfra-com/everyinfra-com-substack-api/) — Substack data
+- [EveryInfra Taobao API](https://apis.io/apis/everyinfra-com/everyinfra-com-taobao-api/) — Taobao data
+- [EveryInfra Telegram API](https://apis.io/apis/everyinfra-com/everyinfra-com-telegram-api/) — Telegram data
+- [EveryInfra Temu API](https://apis.io/apis/everyinfra-com/everyinfra-com-temu-api/) — Temu data
+- [EveryInfra Thomas Net API](https://apis.io/apis/everyinfra-com/everyinfra-com-thomasnet-api/) — ThomasNet data
+- [EveryInfra Threads API](https://apis.io/apis/everyinfra-com/everyinfra-com-threads-api/) — Threads data
+- [EveryInfra Tik Tok API](https://apis.io/apis/everyinfra-com/everyinfra-com-tiktok-api/) — TikTok data
+- [EveryInfra Toutiao API](https://apis.io/apis/everyinfra-com/everyinfra-com-toutiao-api/) — Toutiao data
+- [EveryInfra Trip Advisor API](https://apis.io/apis/everyinfra-com/everyinfra-com-tripadvisor-api/) — TripAdvisor data
+- [EveryInfra Trustpilot API](https://apis.io/apis/everyinfra-com/everyinfra-com-trustpilot-api/) — Trustpilot data
+- [EveryInfra Tumblr API](https://apis.io/apis/everyinfra-com/everyinfra-com-tumblr-api/) — Tumblr data
+- [EveryInfra Twitch API](https://apis.io/apis/everyinfra-com/everyinfra-com-twitch-api/) — Twitch data
+- [EveryInfra Upwork API](https://apis.io/apis/everyinfra-com/everyinfra-com-upwork-api/) — Upwork data
+- [EveryInfra VK API](https://apis.io/apis/everyinfra-com/everyinfra-com-vk-api/) — VK data
+- [EveryInfra Walmart API](https://apis.io/apis/everyinfra-com/everyinfra-com-walmart-api/) — Walmart data
+- [EveryInfra WeChat Channels API](https://apis.io/apis/everyinfra-com/everyinfra-com-wechat-channels-api/) — WeChat Channels data
+- [EveryInfra WeChat Official Accounts API](https://apis.io/apis/everyinfra-com/everyinfra-com-wechat-official-accounts-api/) — WeChat Official Accounts data
+- [EveryInfra Weibo API](https://apis.io/apis/everyinfra-com/everyinfra-com-weibo-api/) — Weibo data
+- [EveryInfra Wikipedia API](https://apis.io/apis/everyinfra-com/everyinfra-com-wikipedia-api/) — Wikipedia data
+- [EveryInfra X (Twitter) API](https://apis.io/apis/everyinfra-com/everyinfra-com-x-twitter-api/) — X (Twitter) data
+- [EveryInfra Xianyu API](https://apis.io/apis/everyinfra-com/everyinfra-com-xianyu-api/) — Xianyu data
+- [EveryInfra Xiaohongshu API](https://apis.io/apis/everyinfra-com/everyinfra-com-xiaohongshu-api/) — Xiaohongshu data
+- [EveryInfra Xing API](https://apis.io/apis/everyinfra-com/everyinfra-com-xing-api/) — Xing data
+- [EveryInfra Yahoo Finance API](https://apis.io/apis/everyinfra-com/everyinfra-com-yahoo-finance-api/) — Yahoo Finance data
+- [EveryInfra Yandex API](https://apis.io/apis/everyinfra-com/everyinfra-com-yandex-api/) — Yandex data
+- [EveryInfra Yelp API](https://apis.io/apis/everyinfra-com/everyinfra-com-yelp-api/) — Yelp data
+- [EveryInfra Youku API](https://apis.io/apis/everyinfra-com/everyinfra-com-youku-api/) — Youku data
+- [EveryInfra YouTube API](https://apis.io/apis/everyinfra-com/everyinfra-com-youtube-api/) — YouTube data
+- [EveryInfra Zhihu API](https://apis.io/apis/everyinfra-com/everyinfra-com-zhihu-api/) — Zhihu data
+- [EveryInfra Zillow API](https://apis.io/apis/everyinfra-com/everyinfra-com-zillow-api/) — Zillow data
+- [EveryInfra Linked In API](https://apis.io/apis/everyinfra-com/everyinfra-com-linked-in-api/) — LinkedIn data
+- [EveryInfra Truthsocial API](https://apis.io/apis/everyinfra-com/everyinfra-com-truthsocial-api/) — Truth Social data
 
 ### Published properties
 
@@ -95,13 +221,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Everyinfra Com Agentic Access](https://apis.io/agentic-access/everyinfra-com/everyinfra-com-agentic-access/)
+- [EveryInfra Agentic Access](https://apis.io/agentic-access/everyinfra-com/everyinfra-com-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [SocialResponse](https://apis.io/schemas/everyinfra-com/everyinfra-com-social-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Everyinfra Com Context](https://apis.io/jsonld/everyinfra-com/everyinfra-com-context/)
 
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Everyinfra Com Openapi Overlay](https://apis.io/overlays/everyinfra-com/everyinfra-com-openapi-overlay/)
+- [EveryInfra Openapi Overlay](https://apis.io/overlays/everyinfra-com/everyinfra-com-openapi-overlay/)
 
 #### Governance rules (1)
 
@@ -109,30 +247,31 @@ Spectral rulesets for the provider's contracts.
 
 - [EveryInfra API Rules](https://apis.io/rules/everyinfra-com/everyinfra-com-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Everyinfra Com Authentication](https://apis.io/security/everyinfra-com/everyinfra-com-authentication/)
-- [Everyinfra Com Domain Security](https://apis.io/security/everyinfra-com/everyinfra-com-domain-security/)
+- [EveryInfra Authentication](https://apis.io/security/everyinfra-com/everyinfra-com-authentication/)
+- [EveryInfra Domain Security](https://apis.io/security/everyinfra-com/everyinfra-com-domain-security/)
+- [EveryInfra Vulnerability Disclosure](https://apis.io/security/everyinfra-com/everyinfra-com-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Everyinfra Com Scopes](https://apis.io/scopes/everyinfra-com/everyinfra-com-scopes/)
+- [EveryInfra Scopes](https://apis.io/scopes/everyinfra-com/everyinfra-com-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Everyinfra Com Plans Pricing](https://apis.io/plans/everyinfra-com/everyinfra-com-plans-pricing/)
+- [EveryInfra Plans Pricing](https://apis.io/plans/everyinfra-com/everyinfra-com-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Everyinfra Com Rate Limits](https://apis.io/rate-limits/everyinfra-com/everyinfra-com-rate-limits/)
+- [EveryInfra Rate Limits](https://apis.io/rate-limits/everyinfra-com/everyinfra-com-rate-limits/)
 
 ## Where to find this API
 
@@ -140,10 +279,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://everyinfra.com/)
 - [Documentation](https://everyinfra.com/docs)
+- [Getting started](https://docs.x.com/x-api/getting-started/pricing)
 - [API reference](https://everyinfra.com/docs)
 - [Pricing](https://everyinfra.com/pricing)
 - [Changelog](https://github.com/everyinfra/analysis-skills/releases/download/v0.4.1/everyinfra-analysis-skills-v0.4.1.zip)
 - [Blog](https://everyinfra.com/blog)
+- [Security](https://everyinfra.com/en/trust#disclosure)
+- [Trust centre](https://everyinfra.com/trust)
 - [Terms of service](https://everyinfra.com/terms)
 - [Privacy policy](https://everyinfra.com/privacy)
 - [GitHub](https://github.com/everyinfra)
@@ -151,24 +293,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.9** — strong · rubric 0.26.0 · scored 2026-11-07
+**Kin Score 48.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.3 |
-| Contract quality | 45.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 36.8 |
+| Discoverability | 60.0 |
+| Contract quality | 52.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 44.5 |
-| Access clarity | 60.0 |
+| Access clarity | 61.7 |
 
-**Agent readiness 42.7** — agent-ready (gated down from agent-native)
+**Agent readiness 42.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | verified |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
@@ -188,8 +330,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/everyinfra-com/](https://apis.io/providers/everyinfra-com/).
 
