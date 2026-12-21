@@ -72,7 +72,7 @@ EveryInfra provides an AI infrastructure platform offering unified API access to
 
 Everything profiled for EveryInfra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/everyinfra-com/](https://apis.io/providers/everyinfra-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (138)
+### APIs (149)
 
 - [EveryInfra Account API](https://apis.io/apis/everyinfra-com/everyinfra-com-account-api/) — Your own account with an API key: balance, discount tier, rate limit, usage, calls, billing, and with write scopes keys, settings and webhooks
 - [EveryInfra AI API](https://apis.io/apis/everyinfra-com/everyinfra-com-ai-api/) — OpenAI-compatible AI API, free for accounts that have topped up
@@ -210,6 +210,17 @@ Everything profiled for EveryInfra is published on APIs.io rather than in this r
 - [EveryInfra YouTube API](https://apis.io/apis/everyinfra-com/everyinfra-com-youtube-api/) — YouTube data
 - [EveryInfra Zhihu API](https://apis.io/apis/everyinfra-com/everyinfra-com-zhihu-api/) — Zhihu data
 - [EveryInfra Zillow API](https://apis.io/apis/everyinfra-com/everyinfra-com-zillow-api/) — Zillow data
+- [EveryInfra Ar Xiv API](https://apis.io/apis/everyinfra-com/everyinfra-com-arxiv-api/) — arXiv data
+- [EveryInfra Bangumi API](https://apis.io/apis/everyinfra-com/everyinfra-com-bangumi-api/) — Bangumi data
+- [EveryInfra Discourse API](https://apis.io/apis/everyinfra-com/everyinfra-com-discourse-api/) — Discourse data
+- [EveryInfra Eastmoney Guba API](https://apis.io/apis/everyinfra-com/everyinfra-com-eastmoney-guba-api/) — Eastmoney Guba data
+- [EveryInfra Hacker News API](https://apis.io/apis/everyinfra-com/everyinfra-com-hacker-news-api/) — Hacker News data
+- [EveryInfra Hugging Face API](https://apis.io/apis/everyinfra-com/everyinfra-com-hugging-face-api/) — Hugging Face data
+- [EveryInfra Hupu API](https://apis.io/apis/everyinfra-com/everyinfra-com-hupu-api/) — Hupu data
+- [EveryInfra Sspai API](https://apis.io/apis/everyinfra-com/everyinfra-com-sspai-api/) — sspai data
+- [EveryInfra Stack Overflow API](https://apis.io/apis/everyinfra-com/everyinfra-com-stack-overflow-api/) — Stack Overflow data
+- [EveryInfra Steam API](https://apis.io/apis/everyinfra-com/everyinfra-com-steam-api/) — Steam data
+- [EveryInfra V2EX API](https://apis.io/apis/everyinfra-com/everyinfra-com-v2ex-api/) — V2EX data
 - [EveryInfra Linked In API](https://apis.io/apis/everyinfra-com/everyinfra-com-linked-in-api/) — LinkedIn data
 - [EveryInfra Truthsocial API](https://apis.io/apis/everyinfra-com/everyinfra-com-truthsocial-api/) — Truth Social data
 
